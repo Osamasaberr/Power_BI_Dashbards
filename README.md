@@ -1,10 +1,6 @@
 # Data Jobs Dashboard w/ Power BI
 
-<a href="https://lukeb.co/powerbi-project1" target="_blank">
-  <img src="../Resources/images/Project1_Dashboard_Overview.gif" alt="Data Jobs Dashboard GIF">
-</a>
-
-> <a href="https://lukeb.co/powerbi-project1" target="_blank">📊 View interactive dashboard here on the Power BI Service</a>
+![alt text](/images/Project_page1.png)
 
 
 ## Introduction
@@ -31,24 +27,30 @@ This project was a journey through key Power BI features. Here's a look at what 
 ---
 
 ## Dashboard Overview
-
 *This report is split into two distinct pages to provide both a high-level summary and a detailed analysis.*
 
 ### Page 1: High-Level Market View
 
-![Data Jobs Dashboard Page 1](../Resources/images/Project1_Dashboard_Page1.gif)  
+![alt text](/images/Project_page1.png)
 
-This is your mission control for the data job market. It showcases key KPIs like total job count, median salaries, and top job titles to give you a quick understanding of what's happening in the job market at a glance.
+The main dashboard provides an overview of the data job market through key performance indicators, including total job postings, median salaries, and the most in-demand job titles.
+
+It allows users to quickly identify market patterns and explore the data through interactive visualizations and filters.
 
 ### Page 2: Job Title Drill Through
 
-![Data Jobs Dashboard Page 2](../Resources/images/Project1_Dashboard_Page2.gif)  
+![alt text](/images/Project_page2.png)
 
-This is the deep-dive page. From the main dashboard, you can drill through to this view to get specific details for a single job title, including salary ranges, work-from-home stats, top hiring platforms, and a global map of job locations.
+The second page provides a more detailed analysis of individual job titles.
+
+Using the drill-through functionality, users can navigate from the main dashboard to explore job-specific information, including salary ranges, work-from-home statistics, leading job-posting platforms, and the geographical distribution of opportunities.
 
 ---
 
 ## Conclusion
 
-This dashboard showcases how Power BI can transform raw job posting data into a powerful tool for career analysis. It allows users to slice, filter, and drill through data to make informed decisions about their career paths.
+This project demonstrates how Power BI can transform raw job-posting data into meaningful and actionable insights.
 
+By combining data transformation, DAX calculations, interactive visualizations, and drill-through functionality, the dashboard provides a practical way to explore the data job market and better understand employment and salary trends.
+
+It also demonstrates my ability to turn raw datasets into structured, interactive reports that support data-driven decision-making
