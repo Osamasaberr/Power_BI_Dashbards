@@ -1,6 +1,5 @@
 # Data Jobs Dashboard w/ Power BI
 
-![alt text](/images/Project_page1.png)
 
 
 ## Introduction
