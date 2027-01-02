@@ -26,7 +26,6 @@ This project was a journey through key Power BI features. Here's a look at what 
 ---
 
 ## Dashboard Overview
-*This report is split into two distinct pages to provide both a high-level summary and a detailed analysis.*
 
 ### Page 1: High-Level Market View
 
